@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Information</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Information</h1>
+
+        <label for="firstName">First Name</label>
+        <input type="text" id="firstName">
+
+        <label for="lastName">Last Name</label>
+        <input type="text" id="lastName">
+
+        <label for="language">Favorite Programming Language</label>
+        <input type="text" id="language">
+
+        <button id="submitButton">Submit</button>
+
+        <hr>
+
+        <div class="output">
+            <h2>Submitted Information</h2>
+
+            <p>First Name: <span id="outputFirstName"></span></p>
+            <p>Last Name: <span id="outputLastName"></span></p>
+            <p>Favorite Programming Language: <span id="outputLanguage"></span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
